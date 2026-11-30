@@ -1,0 +1,9 @@
+{
+  "config.json": 1604,
+  "generation_config.json": 131,
+  "tokenizer.json": 3297799,
+  "tokenizer_config.json": 2391,
+  "onnx/model_q4.onnx": 183173,
+  "onnx/model_q4.onnx_data": 850059264,
+  "chat_template.jinja": 1783
+}
