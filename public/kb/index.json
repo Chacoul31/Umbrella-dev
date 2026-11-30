@@ -1,0 +1,11 @@
+[
+  {
+    "title": "Exemple — Orion",
+    "text": "Orion est une intelligence artificielle développée par Sanogo.\n\nElle fonctionne dans le navigateur grâce à WebGPU, sans serveur Python.",
+    "url": ""
+  },
+  {
+    "title": "Exemple — Réseaux : modèle OSI",
+    "text": "Le modèle OSI comporte 7 couches : physique, liaison de données, réseau, transport, session, présentation, application.\n\nLa couche réseau gère l'adressage IP et le routage."
+  }
+]
